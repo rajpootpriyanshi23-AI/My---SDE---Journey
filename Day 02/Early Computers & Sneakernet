@@ -1,0 +1,190 @@
+# 💻 Day 02: Early Computers & Sneakernet
+
+Welcome to Day 02 of my **How the Internet Works** learning series!
+
+Yesterday, I learned about ENIAC, an early general-purpose electronic computer. Today, I'll explore what happened when more computers were built and why transferring data between them became a challenge.
+
+## 1. The Second Computer — A New Problem
+
+During the late 1940s and 1950s, universities started building their own computers.
+
+One important example was **ILLIAC I** at the University of Illinois.
+
+### ILLIAC I — Important Facts
+
+| Detail | Information |
+|---|---|
+| Name | ILLIAC I |
+| Location | University of Illinois, USA |
+| Date | 1 September 1952 |
+| Significance | First computer owned entirely by an educational institution |
+
+Now imagine two computers:
+
+- ENIAC in Philadelphia.
+- ILLIAC I in Illinois.
+- Approximately 1,200 km apart.
+
+Both computers produced information that the other might need.
+
+But there was a problem:
+
+**How could they exchange data without a network connection?**
+
+## 2. What Was Sneakernet?
+
+**Sneakernet** refers to transferring data physically from one computer to another using storage media instead of a computer network.
+
+People physically carried:
+- Punch cards.
+- Magnetic tapes.
+
+They transported these using cars, trains or planes.
+
+### How Sneakernet Worked
+
+```text
+     COMPUTER A
+    ┌───────────┐
+    │   DATA    │
+    └─────┬─────┘
+          |
+     Save data on
+     punch cards
+      or tape
+          |
+          ▼
+    ┌───────────┐
+    │   HUMAN   │
+    │ COURIER   │
+    └─────┬─────┘
+          |
+     Train / Car
+       / Plane
+          |
+          ▼
+    ┌───────────┐
+    │ COMPUTER B│
+    │ Receives  │
+    │   Data    │
+    └───────────┘
+```
+
+**In simple words:** Instead of sending data electronically, people physically transported the storage device.
+
+## 3. Why Was Sneakernet a Problem?
+
+Sneakernet worked, but it had serious limitations.
+
+| Problem | Explanation |
+|---|---|
+| Slow transfer | Transportation could take days or weeks. |
+| Physical damage | Punch cards or magnetic tapes could be lost or damaged. |
+| Human dependency | Data transfer required someone to carry the storage media. |
+| Poor scalability | More computers meant more physical routes and effort. |
+
+### The Scalability Problem
+
+Imagine connecting N independent computers through physical courier routes.
+
+The number of unique pairwise routes required is:
+
+**N × (N − 1) / 2**
+
+For example:
+
+| Number of Computers | Physical Routes |
+|---|---:|
+| 2 | 1 |
+| 3 | 3 |
+| 4 | 6 |
+| 5 | 10 |
+| 10 | 45 |
+
+As the number of computers increases, manually transferring data becomes increasingly difficult.
+
+## 4. Real-Life Example
+
+Imagine you live in Bhopal and want to send a file to your friend in Bengaluru.
+
+Instead of sending it through the Internet, you have to:
+
+1. Save the file on a storage device.
+2. Travel to Bengaluru.
+3. Hand over the storage device.
+4. Let your friend copy the file.
+
+This is the basic idea behind Sneakernet.
+
+Today, we can send the same file electronically in seconds, depending on its size and network speed.
+
+## 5. The Need for Computer Networking
+
+The limitations of Sneakernet created an important question:
+
+**Why not connect computers directly using wires?**
+
+This idea helped lead towards the development of computer networks.
+
+The next step was to find ways for computers to communicate electronically rather than depending on human couriers.
+
+## 6. What I Learned Today
+
+- More computers were built during the 1950s.
+- ILLIAC I was an important early university computer.
+- Computers needed to exchange information.
+- Sneakernet used physical storage media to transfer data.
+- Physical transfer was slow, unreliable and difficult to scale.
+- The need for faster communication encouraged the development of computer networking.
+
+## 7. Interview Questions
+
+**Q1. What is Sneakernet?**
+
+Sneakernet is a method of transferring data physically between computers using storage devices such as magnetic tapes or punch cards.
+
+**Q2. Why was Sneakernet used?**
+
+It was used because computers did not have direct network connections for exchanging data.
+
+**Q3. What were the disadvantages of Sneakernet?**
+
+It was slow, depended on human transportation, and physical storage media could be lost or damaged.
+
+**Q4. What was ILLIAC I?**
+
+ILLIAC I was an early computer at the University of Illinois, introduced in 1952.
+
+**Q5. Why did computer networking become necessary?**
+
+As more computers were built, manually transferring information became inefficient. Networking provided a way for computers to exchange data electronically.
+
+## 8. Quick Revision Mind Map
+
+```text
+       MULTIPLE COMPUTERS
+               |
+        Need to Share Data
+               |
+          SNEAKERNET
+               |
+      Physical Data Transfer
+               |
+      Punch Cards / Magnetic Tape
+               |
+       Human Transportation
+               |
+       Slow + Difficult + Costly
+               |
+       NEED FOR NETWORKING
+```
+
+## 📌 Tomorrow's Topic
+
+**Day 03 — ARPANET: The Beginning of Computer Networking**
+
+I'll explore why ARPANET was developed, who contributed to it, and how the first computers were connected.
+
+---
+
+*One day, one concept, one step closer to understanding the Internet.*
