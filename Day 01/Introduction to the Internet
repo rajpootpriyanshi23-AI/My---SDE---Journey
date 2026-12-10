@@ -1,0 +1,161 @@
+# 🌐 Day 01: Introduction to the Internet
+
+Welcome to Day 01 of my **How the Internet Works** learning series!
+
+Today, I'll explore the basic idea behind the Internet, why computer networking became necessary, and how the story of connected computers began.
+
+## 1. What is the Internet?
+
+The **Internet** is a worldwide network of interconnected computer networks that allows devices to communicate and exchange information.
+
+It makes it possible to:
+- Send and receive messages.
+- Share files and information.
+- Access websites and online services.
+- Communicate with computers across the world.
+
+### Simple example
+
+When we open a website on a laptop, our device communicates with another computer (a server) through interconnected networks.
+
+## 2. Why Do We Need the Internet?
+
+Imagine a world where computers exist, but they cannot communicate with each other.
+
+- Sharing information becomes difficult.
+- Data must be transferred manually.
+- Accessing information stored on another computer becomes inconvenient.
+- Computers work independently.
+
+This creates a need for computer networking.
+
+**The central idea:** Computers became more useful when they could communicate and share resources.
+
+## 3. Before the Internet — One Computer, No Connection
+
+The lecture begins with an important historical example: **ENIAC**.
+
+### ENIAC — Early Computing Era
+
+| Detail | Information |
+|---|---|
+| Full name | Electronic Numerical Integrator and Computer |
+| Location | University of Pennsylvania, USA |
+| Constructed | 1943–1945 |
+| Publicly unveiled | 14 February 1946 |
+| Developers | John Mauchly and J. Presper Eckert |
+| Technology | Vacuum tubes |
+
+### Important facts
+
+- ENIAC was an early general-purpose electronic computer.
+- It occupied a large room.
+- It contained more than 18,000 vacuum tubes.
+- It had no modern keyboard, monitor or operating system.
+- Reprogramming involved physically changing cables and switches.
+
+### What does ENIAC teach us?
+
+ENIAC had enormous computing power, but it had no network connection.
+
+At that stage, there was no networking problem to solve because there was no other computer to connect it to.
+
+## 4. How the Need for Networking Emerged
+
+As more computers came into existence, a new challenge appeared:
+
+**How can two computers exchange information?**
+
+This question helped drive the development of computer networking.
+
+### Basic concept diagram
+
+```text
+BEFORE NETWORKING
+
+   Computer A          Computer B
+  ┌───────────┐       ┌───────────┐
+  │   Data    │       │   Data    │
+  └───────────┘       └───────────┘
+
+     Separate computers
+     No direct connection
+
+
+AFTER NETWORKING
+
+  ┌───────────┐       ┌───────────┐
+  │ Computer A│───────│ Computer B│
+  └───────────┘       └───────────┘
+
+       Data can be exchanged
+```
+
+*Conceptual illustration of connected computers.*
+
+## 5. Key Terms
+
+| Term | Meaning |
+|---|---|
+| Computer Network | Two or more devices connected to communicate and share resources. |
+| Internet | A worldwide network of interconnected networks. |
+| Data | Information stored or transmitted by computers. |
+| Server | A computer or system that provides services or resources to other devices. |
+| Connectivity | The ability of devices to connect and communicate. |
+
+## 6. What I Learned Today
+
+- The Internet connects computers and networks worldwide.
+- Networking helps computers exchange information.
+- Early computers such as ENIAC worked independently.
+- The growth of computing created a need for communication between computers.
+- The history of the Internet is a series of solutions to real-world problems.
+
+## 7. Interview Questions
+
+**Q1. What is the Internet?**
+
+The Internet is a worldwide network of interconnected computer networks that allows devices to communicate and exchange information.
+
+**Q2. Why do we need computer networks?**
+
+Computer networks allow devices to share data, resources and information without transferring everything manually.
+
+**Q3. What is ENIAC?**
+
+ENIAC was an early general-purpose electronic computer, publicly unveiled in 1946.
+
+**Q4. Who developed ENIAC?**
+
+John Mauchly and J. Presper Eckert.
+
+**Q5. What is the basic purpose of networking?**
+
+To enable communication and resource sharing between connected devices.
+
+## 8. Quick Revision
+
+```text
+          INTERNET
+              |
+    Interconnected Networks
+              |
+     Communication & Sharing
+              |
+       Need for Networking
+              |
+       Early Computers
+              |
+            ENIAC
+        (1943–1946)
+```
+
+## 📌 Tomorrow's Topic
+
+**Day 02 — Early Computers and Sneakernet**
+
+We'll explore what happened when multiple computers existed but sharing data between them was still difficult.
+
+---
+
+*Learning one networking concept every day. Building understanding step by step.* 
