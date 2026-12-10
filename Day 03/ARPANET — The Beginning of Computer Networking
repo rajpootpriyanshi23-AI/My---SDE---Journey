@@ -1,0 +1,241 @@
+# 🌐 Day 03: ARPANET — The Beginning of Computer Networking
+
+Welcome to Day 03 of my **How the Internet Works** learning series!
+
+In the previous topic, I learned about Sneakernet, where people physically carried punch cards and magnetic tapes to transfer data.
+
+But this method was slow and difficult to scale.
+
+So, a new question emerged:
+
+**Why not connect computers through communication lines and exchange data electronically?**
+
+This idea helped lead to ARPANET.
+
+## 1. What is ARPANET?
+
+**ARPANET** stands for **Advanced Research Projects Agency Network**.
+
+It was an early computer network developed with funding from the US Department of Defense through ARPA.
+
+It allowed computers at different research institutions to communicate over a network.
+
+### Why was ARPANET created?
+
+The main problem was that universities had expensive, powerful computers, but researchers at other institutions had difficulty accessing those computing resources.
+
+- Computers cost millions of dollars.
+- Some computers remained underused.
+- Other researchers waited months for computing access.
+- Institutions needed a way to share computing resources.
+
+**The goal:** Connect computers so researchers could communicate and access computing resources more easily.
+
+## 2. Who Funded ARPANET?
+
+### ARPA — Advanced Research Projects Agency
+
+| Detail | Information |
+|---|---|
+| Full name | Advanced Research Projects Agency |
+| Established | 1958 |
+| Organization | US Department of Defense |
+| Historical context | Created in response to the Soviet Union's Sputnik launch |
+
+ARPA funded the development of ARPANET.
+
+**Important:** According to the lecture, ARPANET was not primarily built to survive a nuclear war. Its central motivation was sharing expensive computing resources between research institutions.
+
+## 3. Important People Behind ARPANET
+
+Several researchers and engineers contributed to the development of ARPANET.
+
+| Person | Contribution |
+|---|---|
+| Leonard Kleinrock | Developed queuing theory and mathematical models related to packet networking. |
+| Paul Baran | Proposed robust distributed packet switching. |
+| Larry Roberts | Published the formal ARPANET Program Plan in June 1968. |
+| Steve Crocker | Authored RFC 1. |
+| Jon Postel | Managed Internet numbering and DNS assignments for decades. |
+
+### Important terms
+
+**Queuing Theory:** Mathematical study of waiting lines and how systems handle incoming requests.
+
+**Packet Networking:** A method of sending information by dividing it into smaller units called packets.
+
+**RFC:** Request for Comments — documents used to publish technical ideas and standards related to the Internet.
+
+## 4. IMP — Interface Message Processor
+
+One of the most important parts of ARPANET was the **IMP (Interface Message Processor)**.
+
+- BBN (Bolt, Beranek and Newman) won a $1 million contract to build it.
+- IMPs were dedicated intermediate computers.
+- Their job was to handle network communication and routing.
+- They were ancestors of modern routers.
+
+### Why was IMP needed?
+
+The main host computers were expensive and researchers wanted their computing power to be used for research rather than managing network communication.
+
+BBN developed separate hardware called IMPs to handle the networking work.
+
+**Key takeaway:** The IMP performed network-routing tasks so that host computers did not have to manage all the networking themselves.
+
+## 5. The First Four ARPANET Nodes
+
+ARPANET initially connected four important research institutions.
+
+1. UCLA — University of California, Los Angeles.
+2. SRI — Stanford Research Institute.
+3. UC Santa Barbara — University of California, Santa Barbara.
+4. University of Utah.
+
+### Conceptual network diagram
+
+```text
+              ARPANET
+
+        ┌──────────────┐
+        │     UCLA     │
+        │    Node 1    │
+        └──────┬───────┘
+               |
+             IMP
+               |
+       Communication Network
+               |
+        ┌──────┴───────┐
+        │     SRI      │
+        │    Node 2    │
+        └──────────────┘
+
+        Other connected nodes:
+
+        UC Santa Barbara
+        University of Utah
+```
+
+*Simplified illustration. The original ARPANET expanded beyond these first four nodes.*
+
+## 6. The First ARPANET Message — 29 October 1969
+
+One of the most famous moments in Internet history happened on **29 October 1969**.
+
+The first message was sent from UCLA to Stanford Research Institute (SRI).
+
+### What happened?
+
+- Charley Kline was at UCLA.
+- He attempted to type the word **LOGIN**.
+- The system crashed after the letters **L** and **O**.
+- The first message received was therefore **"LO"**.
+
+### Message journey
+
+```text
+       UCLA
+   Charley Kline
+        |
+        | Types "L"
+        | Types "O"
+        |
+        ▼
+   ARPANET Network
+        |
+        ▼
+       SRI
+
+   Received: "LO"
+
+   System crashed before "G"
+```
+
+**Historical fact:** The first message sent over ARPANET was "LO", not the complete word "LOGIN".
+
+## 7. Why Was ARPANET Important?
+
+ARPANET demonstrated that computers at different locations could communicate through a network.
+
+It helped establish important foundations for modern computer networking.
+
+| Before ARPANET | With ARPANET |
+|---|---|
+| Physical data transfer | Electronic communication |
+| Human couriers | Network communication lines |
+| Independent computers | Connected research computers |
+| Limited resource sharing | Remote access to computing resources |
+
+## 8. What I Learned Today
+
+- ARPANET stands for Advanced Research Projects Agency Network.
+- ARPA funded its development.
+- ARPANET addressed the problem of sharing expensive computing resources.
+- BBN developed the IMP hardware.
+- The first four nodes included UCLA, SRI, UC Santa Barbara and the University of Utah.
+- Charley Kline sent the first ARPANET message on 29 October 1969.
+- The first message was "LO".
+
+## 9. Interview Questions
+
+**Q1. What is ARPANET?**
+
+ARPANET was an early computer network funded by ARPA that connected research institutions and allowed computers to communicate.
+
+**Q2. What is the full form of ARPANET?**
+
+Advanced Research Projects Agency Network.
+
+**Q3. Who funded ARPANET?**
+
+ARPA, the Advanced Research Projects Agency under the US Department of Defense.
+
+**Q4. What is an IMP?**
+
+IMP stands for Interface Message Processor. It was dedicated networking hardware developed by BBN to handle routing in ARPANET.
+
+**Q5. What was the first message sent over ARPANET?**
+
+"LO", sent from UCLA to SRI on 29 October 1969.
+
+**Q6. Who sent the first ARPANET message?**
+
+Charley Kline.
+
+**Q7. Name the first four ARPANET nodes.**
+
+UCLA, Stanford Research Institute, UC Santa Barbara and the University of Utah.
+
+## 10. Quick Revision Mind Map
+
+```text
+                  ARPANET
+                     |
+              Funded by ARPA
+                     |
+              Started in 1969
+                     |
+             BBN developed IMP
+                     |
+             First Four Nodes
+                     |
+      UCLA — SRI — UCSB — Utah
+                     |
+          29 October 1969
+                     |
+          First Message: "LO"
+                     |
+          Foundation of Modern
+             Computer Networks
+```
+
+## 📌 Tomorrow's Topic
+
+**Day 04 — The First Internet Message and Packet Switching**
+
+We'll explore why traditional communication methods were limited and how packet switching changed the way computers exchange information.
+
+---
+
+*Learning one concept every day. Building strong computer networking fundamentals.*
