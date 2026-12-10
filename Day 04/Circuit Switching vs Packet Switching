@@ -1,0 +1,251 @@
+# 🌐 Day 04: Circuit Switching vs Packet Switching
+
+Welcome to Day 04 of my **How the Internet Works** learning series!
+
+In the previous topic, I learned about ARPANET and how computers were connected to communicate with each other.
+
+Today, I'll explore two important communication techniques:
+
+- Circuit Switching
+- Packet Switching
+
+Understanding their differences helps explain how modern computer networks transfer data.
+
+## 1. What is Switching in Networking?
+
+**Switching** is the process of moving data from a sender to a receiver through a network.
+
+Different switching techniques use different methods to transfer information.
+
+Two important techniques are Circuit Switching and Packet Switching.
+
+## 2. Circuit Switching — The Telephone Way
+
+**Definition:** Circuit Switching is a communication method in which a dedicated path is established between two devices for the entire communication session.
+
+It was commonly associated with traditional telephone networks.
+
+### How does it work?
+
+1. A sender initiates communication.
+2. A dedicated path is established.
+3. The communication uses that reserved path.
+4. The path remains reserved until the communication ends.
+
+### Diagram
+
+```text
+ SENDER
+    |
+   SW1
+    |
+   SW2
+    |
+   SW3
+    |
+ RECEIVER
+
+Dedicated communication path
+```
+
+### What happens if a switch fails?
+
+```text
+ SENDER
+    |
+   SW1
+    |
+   SW2  ❌ FAILED
+    |
+   SW3
+    |
+ RECEIVER
+
+Communication is interrupted.
+```
+
+If an intermediate switch fails, the communication can terminate.
+
+### Limitations of Circuit Switching
+
+- A dedicated path remains reserved for the entire call.
+- Network capacity can be wasted during silence or pauses.
+- Failure of an intermediate switch can interrupt communication.
+
+## 3. Packet Switching — The Internet Way
+
+**Definition:** Packet Switching is a communication method in which data is divided into smaller units called packets.
+
+These packets travel through a network and are reassembled at the destination.
+
+### How does it work?
+
+1. The sender divides data into packets.
+2. Each packet carries information needed for delivery.
+3. Packets can travel through different network paths.
+4. The receiver collects the packets.
+5. The original data is reassembled in the correct order.
+
+### Diagram
+
+```text
+              SENDER
+                 |
+          Divide into Packets
+                 |
+          ┌──────┼──────┐
+          |      |      |
+        Pkt 1  Pkt 2  Pkt 3
+          |      |      |
+         R1     R2     R3
+          |      |      |
+          └──────┼──────┘
+                 |
+              RECEIVER
+                 |
+          Reassemble Data
+```
+
+### What if a network path fails?
+
+Packet switching can route packets around a failed network node when an alternative route is available.
+
+```text
+              SENDER
+                 |
+                R1
+                 |
+             R2 ❌ DEAD
+                 |
+          Alternative Route
+                 |
+                R4
+                 |
+              RECEIVER
+```
+
+This makes packet switching more resilient to network failures.
+
+## 4. Circuit Switching vs Packet Switching
+
+| Feature | Circuit Switching | Packet Switching |
+|---|---|---|
+| Path | Dedicated fixed path | Dynamic packet routes |
+| Reservation | Path reserved for full communication | No dedicated end-to-end path reservation |
+| Efficiency | Capacity may be wasted during silence | Multiple users can share network lines |
+| Failure | A switch failure can terminate communication | Packets may be rerouted |
+| Data transfer | Continuous communication over a circuit | Data divided into packets |
+| Example | Traditional landline telephone network | Internet |
+
+## 5. Real-Life Analogy — Sending a 200-Page Book
+
+Imagine you need to send a 200-page book from Bhopal to Bengaluru.
+
+### Option A: Circuit Switching
+
+- Put the entire book in one truck.
+- The truck follows one reserved route.
+- If the truck has an accident, the entire book may be lost.
+
+### Option B: Packet Switching
+
+- Divide the book into 200 pages.
+- Give each page a serial number.
+- Put the pages into separate envelopes.
+- Send them through different routes.
+- The receiver arranges the pages using their serial numbers.
+
+If a page is missing, the receiver can request it again.
+
+**This is the basic idea behind packet-based communication.**
+
+## 6. Why Is Packet Switching Important?
+
+Packet switching provides several advantages:
+
+- Efficient sharing of network resources.
+- Packets can use different routes.
+- Alternative routes may be used when a network path fails.
+- Data can be divided into manageable units.
+- It supports communication across interconnected networks.
+
+**Key takeaway:** The Internet uses packet switching to transfer data across networks.
+
+## 7. Important Terms
+
+| Term | Meaning |
+|---|---|
+| Switching | Moving data through a network. |
+| Circuit | A dedicated communication path. |
+| Packet | A small unit of data transmitted through a network. |
+| Router | A networking device that forwards packets. |
+| Reassembly | Combining received packets to reconstruct the original data. |
+| Sequence Number | Information used to identify the order of data segments or packets. |
+
+## 8. What I Learned Today
+
+- Switching is the process of transferring data through a network.
+- Circuit Switching uses a dedicated path.
+- Packet Switching divides data into smaller packets.
+- Packet Switching allows packets to travel through different routes.
+- The receiver reassembles data in the correct order.
+- The Internet uses Packet Switching.
+
+## 9. Interview Questions
+
+**Q1. What is Switching in Computer Networks?**
+
+Switching is the process of transferring data from a sender to a receiver through a network.
+
+**Q2. What is Circuit Switching?**
+
+Circuit Switching establishes a dedicated communication path between two devices for the entire session.
+
+**Q3. What is Packet Switching?**
+
+Packet Switching divides data into smaller packets that travel through a network and are reassembled at the destination.
+
+**Q4. What is the main difference between Circuit Switching and Packet Switching?**
+
+Circuit Switching reserves a dedicated path, whereas Packet Switching sends data in packets that can travel through different routes.
+
+**Q5. Which switching technique does the Internet use?**
+
+The Internet uses Packet Switching.
+
+**Q6. Why is Packet Switching more resilient?**
+
+Because packets may be forwarded through alternative routes when a network path or node becomes unavailable.
+
+## 10. Quick Revision Mind Map
+
+```text
+               SWITCHING
+                   |
+          Moves Data Through
+              a Network
+                   |
+          ┌────────┴────────┐
+          |                 |
+        CIRCUIT           PACKET
+        SWITCHING         SWITCHING
+          |                 |
+     Dedicated Path     Data Divided
+          |             into Packets
+     Fixed Route             |
+          |             Different Routes
+     Telephone               |
+     Networks            Reassembly
+                            |
+                         INTERNET
+```
+
+## 📌 Tomorrow's Topic
+
+**Day 05 — TCP/IP and the Birth of the Internet**
+
+We'll explore how different networks with incompatible communication rules learned to communicate using a common protocol.
+
+---
+
+*One concept every day. Understanding the technology behind the Internet.*
